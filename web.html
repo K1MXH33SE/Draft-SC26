@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDGMCAMP26</title>
+    <link rel="stylesheet" href="website.css">
+</head>
+
+<body>
+
+    <!--Intro section-->
+    <section class="intro">
+        HEIRS
+    </section>
+
+    <section class="dates">
+        <div class="dates-inner">
+            14 JANUARY 2026 – 17 JANUARY 2026
+        </div>
+    </section>
+
+    <!--video-->
+    <section class="video">
+        <video controls class="video-player">
+            <source src="eat.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <!--about section-->
+    <section class="about">
+        <p>At SC26 we believe every young person would have a moment with Jesus, but also be empowered to leave camp
+            living with Jesus and His power in their life everyday - a generation filled with boldness.
+            Acts 4:13 - When they saw the courage of Peter and John and realized that they were unschooled, ordinary
+            men, they were astonished and they took note that these men had been with Jesus.
+        </p>
+
+        <!--register button-->
+        <a href="https://wcrc.infoodle.com/form_process?g=60cbcaa9-81ee-4b55-83b2-6dba9e860a2e">
+            <button id="button1">Register Now</button>
+        </a>
+    </section>
+
+    <!-- ========================================= -->
+    <!-- SECTION 1: NEED TO KNOW (Peach & Cream)   -->
+    <!-- ========================================= -->
+    
+    <div class="section-header-bar">
+        Need to know <span>+</span>
+    </div>
+
+    <section class="programme-style-section">
+        <h2 class="programme-title">Camp Essentials</h2>
+        <p class="programme-subtitle">*Don't forget these</p>
+
+        <!-- Packing List -->
+        <div class="accordion-item">
+            <div class="accordion-header" onclick="toggleContent('packingList', this)">
+                <span class="accordion-title">Packing List</span>
+                <span class="accordion-icon">+</span>
+            </div>
+            <div id="packingList" class="accordion-content">
+                <ul>
+                    <li>Everyday Clothes</li>
+                    <li>Clothes to get Dirty!</li>
+                    <li>Togs + Towel</li>
+                    <li>Sleeping bag</li>
+                    <li>Toiletries + Sunscreen</li>
+                    <li>Bible + Notebook</li>
+                    <li>Tent</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Travel Info -->
+        <div class="accordion-item">
+            <div class="accordion-header" onclick="toggleContent('travel', this)">
+                <span class="accordion-title">Travel Info</span>
+                <span class="accordion-icon">+</span>
+            </div>
+            <div id="travel" class="accordion-content">
+                <p>
+                    We meet at the church at 8am sharp. Bus leaves at 8:30am. 
+                    Please ensure all bags are labelled. We return Saturday approx 2pm.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- SECTION 2: PROGRAMME (Horizontal Scroll)  -->
+    <!-- ========================================= -->
+
+    <!-- This container is tall to allow scrolling space -->
+    <section class="scroll-container">
+        
+        <!-- WRAPPER: The Background Image lives here now -->
+        <div class="sticky-wrapper">
+            
+            <!-- TRACK: Only holds text cards -->
+            <div class="horizontal-track">
+
+                <!-- DAY 1: WEDNESDAY -->
+                <div class="day-card">
+                    <div class="day-content">
+                        <div class="day-header">
+                            <h2>WEDNESDAY</h2>
+                        </div>
+                        <div class="day-schedule">
+                            <div class="time-slot">
+                                <span class="time">09:00 AM</span>
+                                <span class="event">Arrival & Rego</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">10:30 AM</span>
+                                <span class="event">Welcome Rally</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">12:30 PM</span>
+                                <span class="event">Lunch</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">02:00 PM</span>
+                                <span class="event">Tribal Wars</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">06:00 PM</span>
+                                <span class="event">Dinner</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">07:30 PM</span>
+                                <span class="event">Session One</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">10:00 PM</span>
+                                <span class="event">Late Night Cafe</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DAY 2: THURSDAY -->
+                <div class="day-card">
+                    <div class="day-content">
+                        <div class="day-header">
+                            <h2>THURSDAY</h2>
+                        </div>
+                        <div class="day-schedule">
+                            <div class="time-slot">
+                                <span class="time">08:00 AM</span>
+                                <span class="event">Breakfast</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">09:30 AM</span>
+                                <span class="event">Morning Devotion</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">11:00 AM</span>
+                                <span class="event">Electives</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">01:00 PM</span>
+                                <span class="event">Lunch</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">02:30 PM</span>
+                                <span class="event">Water Slide</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">07:30 PM</span>
+                                <span class="event">Session Two</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">05:00 AM</span>
+                                <span class="event">Prank Wars</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DAY 3: FRIDAY -->
+                <div class="day-card">
+                    <div class="day-content">
+                        <div class="day-header">
+                            <h2>FRIDAY</h2>
+                        </div>
+                        <div class="day-schedule">
+                            <div class="time-slot">
+                                <span class="time">09:00 AM</span>
+                                <span class="event">Sleep in</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">10:30 AM</span>
+                                <span class="event">Brunch</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">01:00 PM</span>
+                                <span class="event">Beach Trip</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">04:00 PM</span>
+                                <span class="event">Showers & Prep</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">06:00 PM</span>
+                                <span class="event">Banquet Dinner</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">08:00 PM</span>
+                                <span class="event">Final Session</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">11:00 PM</span>
+                                <span class="event">Bonfire</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================= -->
+    <!-- SECTION 3: OUTRO (Vertical)               -->
+    <!-- ========================================= -->
+    <section class="outro">
+        Can't wait to see you there!
+    </section>
+
+
+    <!-- INSTAGRAM BUTTON -->
+    <a href="https://www.instagram.com" target="_blank" class="insta-float" title="Follow us on Instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="white">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+        </svg>
+    </a>
+
+    <script src="web.js" defer></script>
+
+</body>
+</html>
